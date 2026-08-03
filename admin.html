@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>لوحة الإدارة</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+
+🕌 لوحة الإدارة
+
+</div>
+
+<nav>
+
+<a href="index.html">الرئيسية</a>
+
+<a href="about.html">عن الموقع</a>
+
+</nav>
+
+</header>
+
+<section class="admin-page">
+
+<h1>
+
+إضافة تلاوة جديدة
+
+</h1>
+
+<form id="videoForm">
+
+<div class="input-group">
+
+<label>
+
+اسم التلاوة
+
+</label>
+
+<input
+type="text"
+id="title"
+placeholder="مثال: سورة الرحمن"
+required>
+
+</div>
+
+<div class="input-group">
+
+<label>
+
+اسم القارئ
+
+</label>
+
+<input
+type="text"
+id="reader"
+placeholder="مثال: عبد الرحمن السديس"
+required>
+
+</div>
+
+<div class="input-group">
+
+<label>
+
+رابط YouTube
+
+</label>
+
+<input
+type="url"
+id="url"
+placeholder="https://youtube.com/..."
+required>
+
+</div>
+
+<div class="input-group">
+
+<label>
+
+القسم
+
+</label>
+
+<select id="category">
+
+<option value="quran">القرآن الكريم</option>
+
+<option value="hadith">الأحاديث</option>
+
+<option value="athkar">الأذكار</option>
+
+</select>
+
+</div>
+
+<button type="submit">
+
+نشر
+
+</button>
+
+<p id="message"></p>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>
+
+© 2026 جميع الحقوق محفوظة - أيوب معمري
+
+</p>
+
+</footer>
+
+<script type="module" src="admin.js"></script>
+
+</body>
+
+</html>
